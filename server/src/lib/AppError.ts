@@ -4,8 +4,8 @@ export interface FieldValidationError {
 }
 
 interface AppErrorOptions {
-  code?: string;
-  errors?: FieldValidationError[];
+  code?: string | undefined;
+  errors?: FieldValidationError[] | undefined;
 }
 
 export class AppError extends Error {
